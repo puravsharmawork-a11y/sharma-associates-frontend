@@ -1,0 +1,11 @@
+/* Central theme file — the ONLY place to edit to re-theme the whole site.
+   Values are R G B triplets (no commas) so Tailwind's <alpha-value> works. */
+:root {
+  --color-ink: 20 19 15;        /* near-black */
+  --color-charcoal: 44 42 38;   /* dark grey */
+  --color-graphite: 96 93 87;   /* mid grey */
+  --color-stone: 176 171 161;   /* light grey */
+  --color-sand: 232 226 214;    /* beige */
+  --color-paper: 250 249 246;   /* off-white */
+  --color-bronze: 168 116 72;   /* warm accent, used sparingly */
+}
